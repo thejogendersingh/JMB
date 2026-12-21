@@ -7,9 +7,17 @@ import { HotelPage } from './pages/HotelPage';
 import { ToursPage } from './pages/ToursPage';
 import { CarRentalPage } from './pages/CarRentalPage';
 import { ContactPage } from './pages/ContactPage';
+import { NotFoundPage } from './pages/NotFoundPage';
 import ScrollToTop from './utils/ScrollToTop';
 
+// Set to false to restore the live website
+const SHOW_404 = true;
+
 function App() {
+  if (SHOW_404) {
+    return <NotFoundPage />;
+  }
+
   return (
     <Router>
       <ScrollToTop />
