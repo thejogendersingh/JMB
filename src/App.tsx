@@ -11,7 +11,7 @@ import { NotFoundPage } from './pages/NotFoundPage';
 import ScrollToTop from './utils/ScrollToTop';
 
 // Set to false to restore the live website
-const SHOW_404 = true;
+const SHOW_404 = false;
 
 function App() {
   if (SHOW_404) {
